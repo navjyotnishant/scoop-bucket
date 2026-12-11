@@ -1,17 +1,17 @@
 {
-    "version": "0.9.0",
+    "version": "0.9.1",
     "description": "Record AI-attribution provenance in git trailers, so productivity claims tie to evidence.",
     "homepage": "https://github.com/navjyotnishant/whodunit",
     "license": "Apache-2.0",
     "architecture": {
         "64bit": {
-            "url": "https://github.com/navjyotnishant/whodunit/releases/download/v0.9.0/dun_v0.9.0_windows_amd64.zip",
-            "hash": "3e6b3c0c3cbeebea7389f39ac53ebc1736d82722e5b804a173340074509cad63",
+            "url": "https://github.com/navjyotnishant/whodunit/releases/download/v0.9.1/dun_v0.9.1_windows_amd64.zip",
+            "hash": "677094d941f55840b527b9727d2cea8db67d7e4a9c40ece22ef991804c1984a1",
             "bin": [["dun.exe", "dun"]]
         },
         "arm64": {
-            "url": "https://github.com/navjyotnishant/whodunit/releases/download/v0.9.0/dun_v0.9.0_windows_arm64.zip",
-            "hash": "ef8198bc520aad63e38667176fde6f3ce68bfdb6bb2f1008ba61a5c0ada4e315",
+            "url": "https://github.com/navjyotnishant/whodunit/releases/download/v0.9.1/dun_v0.9.1_windows_arm64.zip",
+            "hash": "a7024818f64d106d4ffb9719cf46534c0ea1651c2777efb0c9c6cdb79009640a",
             "bin": [["dun.exe", "dun"]]
         }
     },
